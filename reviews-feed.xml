@@ -12,6 +12,34 @@
   </publisher>
   <reviews>
     <review>
+      <review_id>1486768856</review_id>
+      <reviewer>
+        <name>Anonymous</name>
+        <is_anonymous>true</is_anonymous>
+      </reviewer>
+      <review_timestamp>2026-12-31T11:05:27Z</review_timestamp>
+      <title>アコギにもオススメです</title>
+      <content>アコギの人にもオススメです（勝手にPR）
+BLACK×BLACKというシンプルな組み合わせにしてみましたが気に入りました。
+ネックを握りながら、片手での長さの微調整もしやすいです。
+別売りのレザーパーツで色を変えても楽しめそうです。
+素敵な商品をありがとうございました。</content>
+      <review_url type="singleton">https://708works.jp/products/duet-cw73r</review_url>
+      <ratings>
+        <overall min="1" max="5">5</overall>
+      </ratings>
+      <products>
+        <product>
+          <product_ids>
+            <skus><sku>duet-cw73r</sku></skus>
+            <brands><brand>708works</brand></brands>
+          </product_ids>
+          <product_name>duet デュエット｜無段階で調整できる“いいとこどり”ウロコギターストラップ</product_name>
+          <product_url>https://708works.jp/products/duet-cw73r</product_url>
+        </product>
+      </products>
+    </review>
+    <review>
       <review_id>1430879144</review_id>
       <reviewer>
         <name>Anonymous</name>
